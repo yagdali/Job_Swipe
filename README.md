@@ -1,0 +1,2 @@
+# Job_Swipe
+Job hunting website using node.js, react.js, PostgreSQL, GCP. This application combines swiping convince from apps like tinder to quickly apply to you jobs you would be inrested in. Jobs will be shown to you in the swipe menu based on users unique skill sets. View your job history. Message intrested employeers. Turn on dark morde if your eyes get tired and find a new job with Job Swipe. 
