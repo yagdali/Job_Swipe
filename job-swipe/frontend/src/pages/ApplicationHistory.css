@@ -1,0 +1,73 @@
+.history-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: #f9f9f9;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .history-header {
+    text-align: center;
+    color: #333;
+    margin-bottom: 1rem;
+  }
+  
+  .error-text {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .history-card {
+    width: 220px;          
+    margin: 0.5rem;
+    padding: 0.75rem;
+    border: 1px solid #18d722;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  }
+  
+  .history-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  }
+  
+  .job-title {
+    margin: 0;
+    color: #007bff;
+    font-size: 1.2rem;
+  }
+  
+  .company-name {
+    margin: 0.25rem 0 0;
+    color: #555;
+  }
+
+  .job-info {
+    margin: 0.3rem 0;
+    font-size: 0.9rem;
+    color: #555;
+  }
+  
+  .job-status {
+    margin: 0.2rem 0;
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #007bff; 
+  }
+
+  .history-image {
+    width: 100px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+  }

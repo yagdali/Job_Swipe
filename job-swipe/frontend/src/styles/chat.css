@@ -1,0 +1,96 @@
+.chat-container {
+    display: flex;
+    height: 100vh;
+    background: var(--background-color);
+    
+}
+
+.chat-container li{
+
+    list-style: none;
+    margin: 0;
+    padding: 5px 0;
+    font-size: 16px;    
+    font-weight: 400;
+    line-height: 1.5;
+
+    color: var(--text-color);
+
+}
+
+.chat-container h2{
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.sidebar {
+    width: 25%;
+    background: color-mix(in srgb, var(--background-color) 85%, #4ba539);
+    padding: 20px;
+}
+
+.chat-window {
+    width: 75%;
+    background: color-mix(in srgb, var(--background-color) 85%, rgb(135, 135, 222));
+    opacity: 85%;
+    padding: 20px;
+}
+
+.messages {
+    height: 60vh;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.sent, .received {
+    max-width: 60%;
+    padding: 10px;
+    border-radius: 20px;
+    margin: 5px 10px;
+    word-wrap: break-word;
+    display: inline-block;
+}
+
+.sent {
+    align-self: flex-end;
+    background: #007bff;
+    color: white;
+    border-bottom-right-radius: 5px;
+}
+
+.received {
+    align-self: flex-start;
+    background: #e5e5ea;
+    color: black;
+    border-bottom-left-radius: 5px;
+}
+
+.input-row {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    margin-top: 10px;
+
+}
+
+.input-row input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.input-row button {
+    width: 100%;
+    background: #000a90;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
